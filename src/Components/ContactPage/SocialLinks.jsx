@@ -13,11 +13,6 @@ const SocialLinks = ({ isContactPage = false }) => {
             icon: Instagram,
             href: "https://www.instagram.com/atmosfericos.donesteban/?igsh=MTRseWpxcnNtcnlscg%3D%3D#",
             label: "Instagram"
-        },
-        {
-            icon: Linkedin,
-            href: "#",
-            label: "LinkedIn"
         }
     ];
 

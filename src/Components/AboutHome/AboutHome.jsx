@@ -8,7 +8,7 @@ const AboutHome = () => {
 
     return (
         <section
-            className="mx-auto px-4 sm:px-6 py-12 md:py-20 lg:py-24 bg-white text-black max-w-7xl"
+            className="mx-auto px-4 sm:px-6 py-12 md:py-20 lg:py-24 bg-[#dce8ef] text-black max-w-7xl"
             aria-labelledby="about-heading"
             style={{
                 // 👇 CONTENCIÓN CRÍTICA para prevenir CLS

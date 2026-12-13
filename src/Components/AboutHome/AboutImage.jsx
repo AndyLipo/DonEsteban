@@ -9,7 +9,7 @@ const AboutImage = ({
 }) => {
     return (
         <div className={`lg:w-1/2 ${className}`}>
-            <Card className="overflow-hidden rounded-2xl border-0 shadow-lg">
+            <Card className="overflow-hidden rounded-2xl">
                 <CardContent className="p-0">
                     <img
                         className="w-full h-auto object-cover rounded-2xl p-2"

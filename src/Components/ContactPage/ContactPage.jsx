@@ -6,6 +6,7 @@ import MenuButton from './MenuButton';
 import HeroSection from './HeroSection';
 import SocialLinks from './SocialLinks';
 import AboutVideo from '../../assets/aboutVideo.mp4';
+//import AboutImgPos from '../../../public/assets/aboutImgVid.webp';
 import { Helmet } from 'react-helmet-async';
 
 export default function ContactPage() {
@@ -30,6 +31,9 @@ export default function ContactPage() {
                     videoSrc={AboutVideo}
                     className="absolute inset-0 w-full h-full object-cover"
                 />
+                {/* <img src={AboutImgPos} alt=""
+                    className='absolute inset-0 w-full h-full object-cover'
+                /> */}
 
                 {/* Side Menu */}
                 <SideMenu isOpen={isMenuOpen} onClose={closeMenu} />

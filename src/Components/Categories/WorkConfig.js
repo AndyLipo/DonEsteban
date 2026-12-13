@@ -1,6 +1,6 @@
-import Pileta from '../../assets/imagen-deagote.webp'
+import Pileta from '../../../public/assets/destapprof.webp'
 import Mecanica from '../../assets/destapacion-mecanica.webp'
-import Pozo from '../../assets/desagote-pozo.webp'
+import Pozo from '../../../public/assets/trabajdest.webp'
 import Sotano from '../../assets/sotano.webp'
 import Plomeria from '../../assets/plomeria.webp'
 import Asequia from '../../assets/asequia.webp'
@@ -16,6 +16,9 @@ import Tanque2 from '../../assets/GaleriaTanque2.webp'
 import GV1 from '../../assets/GalleryVideo.mp4'
 import GV2 from '../../assets/GalleryVideo2.mp4'
 import GV3 from '../../assets/GalleryVideo3.mp4'
+import TrDs from '../../assets/trabajoDesagote.mp4'
+import Desobtruccion from '/public/assets/desobrtuctor.webp'
+
 export const workConfig = {
     header: {
         image: Pileta,
@@ -48,7 +51,7 @@ export const workConfig = {
     gallery: [
         {
             id: 3,
-            title: "Desagote de sótanos inundados",
+            title: "Destapaciones de sótanos inundados",
             img: Sotano,
         },
         {
@@ -65,6 +68,11 @@ export const workConfig = {
             id: 6,
             title: "Destapación de cámaras sépticas",
             img: Septica,
+        },
+        {
+            id: 7,
+            title: "Desobstrucciones",
+            img: Desobtruccion,
         },
     ],
     carouselOnly: [
@@ -134,6 +142,12 @@ export const workConfig = {
             title: "Tu nueva imagen 2",
             type: 'video',
             img: GV3,// Reemplaza con la imagen que quieras
+        },
+        {
+            id: 17,
+            title: "trabajo destapacion",
+            type: 'video',
+            img: TrDs,
         },
     ],
 };

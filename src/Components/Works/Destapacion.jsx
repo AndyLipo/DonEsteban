@@ -10,9 +10,6 @@ import {
     Pipette,
     MessageCircle,
     MapPin,
-    ShieldCheck,
-    Search,
-    CircleHelp,
 } from 'lucide-react'
 
 import Navbar from '../Navbar/Navbar'
@@ -62,7 +59,7 @@ const faqs = [
             'Podés consultarnos por desagote de pozos ciegos, limpieza de cámaras sépticas y problemas de obstrucción en cañerías y desagües. Contanos qué sucede para confirmar qué servicio necesitás.',
     },
     {
-        question: '¿En qué zonas trabajan?',
+        question: '¿En qué zonas trabajamos?',
         answer:
             'Trabajamos en Escobar y localidades cercanas de Zona Norte del Gran Buenos Aires. Escribinos con tu ubicación para confirmar la cobertura.',
     },
@@ -156,7 +153,7 @@ export const Destapacion = () => {
                         <div className="max-w-2xl">
                             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-400/10 px-4 py-2 text-sm font-medium text-sky-200">
                                 <Truck size={17} />
-                                Destapaciones y desagotes
+                                Destapaciones y desagotes en Zona Norte
                             </div>
 
                             <h1 className="text-4xl font-black leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -221,7 +218,7 @@ export const Destapacion = () => {
 
                             <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-slate-800 shadow-2xl">
                                 <img
-                                    src="/images/destapaciones/camion-atmosferico.webp"
+                                    src="../../assets/camion-costado.webp"
                                     alt="Camión atmosférico de Don Esteban para servicios de desagote"
                                     width="900"
                                     height="1100"
@@ -389,7 +386,7 @@ export const Destapacion = () => {
                         <div className="relative">
                             <div className="overflow-hidden rounded-3xl bg-slate-200 shadow-xl">
                                 <img
-                                    src="/images/destapaciones/trabajo-desagote.webp"
+                                    src="/public/assets/camion2.webp"
                                     alt="Trabajo de desagote y mantenimiento de instalaciones"
                                     width="1000"
                                     height="800"
@@ -580,7 +577,7 @@ export const Destapacion = () => {
 
                         <a
                             href={whatsappUrl(
-                                '¡Hola! Me gustaría hacer una consulta sobre sus servicios de destapacion: '
+                                '¡Hola! Me gustaría hacer una consulta sobre sus servicios de destapacion o desagote '
                             )}
                             target="_blank"
                             rel="noopener noreferrer"
