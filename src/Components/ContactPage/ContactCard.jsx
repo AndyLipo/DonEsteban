@@ -34,7 +34,7 @@ const ContactCard = () => {
 
             <button
                 onClick={handleEmailClick}
-                className="w-12 h-12 bg-[#2469a0] hover:bg-[#2469a0]/50 rounded-full flex items-center justify-center transition-colors group"
+                className="w-12 h-12 bg-[#2469a0] hover:bg-[#2469a0]/50 rounded-full flex items-center justify-center transition-colors group cursor-pointer"
                 aria-label="Enviar email"
             >
                 <Send size={18} className="text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />

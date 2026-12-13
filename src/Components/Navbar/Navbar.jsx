@@ -16,7 +16,7 @@ export default function Navbar() {
 
     const trabajosLinks = [
         { name: 'Destapación', path: '/destapacion' },
-        { name: 'Plomería', path: '/plomeria' },
+        { name: 'Desobstruccion', path: '/desobstruccion' },
     ]
 
     const closeMenus = () => {
@@ -31,7 +31,7 @@ export default function Navbar() {
         }`
 
     return (
-        <header className="fixed top-0 left-0 z-50 w-full rounded-3xl bg-white/40 shadow-sm backdrop-blur-md">
+        <header className="fixed top-0 left-0 z-50 w-full rounded-3xl bg-white/60 shadow-sm backdrop-blur-md">
             <div className="container mx-auto">
                 <div className="flex items-center justify-between px-3 py-3 sm:px-6">
                     {/* Logo */}
@@ -65,7 +65,7 @@ export default function Navbar() {
                         <div className="group relative">
                             <button
                                 type="button"
-                                className="flex items-center gap-2 rounded-xl px-4 py-3 text-gray-800 transition-colors hover:text-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                                className="flex items-center gap-2 rounded-xl px-4 py-3 text-gray-800 transition-colors hover:text-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 cursor-pointer"
                                 aria-haspopup="true"
                             >
                                 Trabajos
@@ -75,15 +75,15 @@ export default function Navbar() {
                                 />
                             </button>
 
-                            <div className="invisible absolute right-0 top-full z-50 w-64 translate-y-2 rounded-2xl border border-gray-200 bg-white p-2 opacity-0 shadow-lg transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                            <div className="invisible absolute right-0 top-full z-50 w-64 translate-y-2 rounded-2xl border border-gray-200 bg-white/60 p-2 opacity-0 shadow-lg transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
                                 {trabajosLinks.map((link) => (
                                     <NavLink
                                         key={link.path}
                                         to={link.path}
                                         className={({ isActive }) =>
                                             `block rounded-xl px-4 py-3 transition-colors ${isActive
-                                                ? 'bg-gray-100 font-semibold text-blue-700'
-                                                : 'text-gray-800 hover:bg-gray-100 hover:text-blue-700'
+                                                ? 'font-semibold text-blue-700'
+                                                : 'text-gray-800  hover:text-blue-700'
                                             }`
                                         }
                                     >
@@ -141,7 +141,7 @@ export default function Navbar() {
                                 onClick={() =>
                                     setTrabajosOpen(!trabajosOpen)
                                 }
-                                className="flex w-full items-center justify-between rounded-xl px-4 py-3 text-gray-800 transition-colors hover:bg-gray-100 hover:text-blue-700"
+                                className="flex w-full items-center justify-between rounded-xl px-4 py-3 text-gray-800 transition-colors hover:bg-gray-100 hover:text-blue-700 cursor-pointer"
                                 aria-expanded={trabajosOpen}
                             >
                                 <span>Trabajos</span>
@@ -153,7 +153,7 @@ export default function Navbar() {
                             </button>
 
                             {trabajosOpen && (
-                                <div className="ml-3 mt-1 space-y-1 border-l-2 border-gray-200 pl-3">
+                                <div className="ml-3 mt-1 space-y-1 border-l-2 border-gray-200 pl-3 cursor-pointer">
                                     {trabajosLinks.map((link) => (
                                         <NavLink
                                             key={link.path}

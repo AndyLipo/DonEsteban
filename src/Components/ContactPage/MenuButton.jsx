@@ -6,7 +6,7 @@ const MenuButton = ({ onClick, isOpen }) => {
     return (
         <button
             onClick={onClick}
-            className="text-white hover:text-[#3dd6af] transition-colors"
+            className="text-white hover:text-[#3dd6af] transition-colors cursor-pointer"
             aria-label="Abrir menú"
         >
             <div className="space-y-1">

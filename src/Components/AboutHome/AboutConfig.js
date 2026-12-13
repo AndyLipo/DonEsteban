@@ -1,4 +1,4 @@
-import ImgAb from '../../assets/img-about.webp'
+import ImgAb from '../../../public/assets/panfleto.webp'
 export const aboutConfig = {
     image: {
         src: ImgAb,
