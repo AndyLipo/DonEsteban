@@ -386,7 +386,7 @@ export const Destapacion = () => {
                         <div className="relative">
                             <div className="overflow-hidden rounded-3xl bg-slate-200 shadow-xl">
                                 <img
-                                    src="/public/assets/camion2.webp"
+                                    src="/assets/camion2.webp"
                                     alt="Trabajo de desagote y mantenimiento de instalaciones"
                                     width="1000"
                                     height="800"
