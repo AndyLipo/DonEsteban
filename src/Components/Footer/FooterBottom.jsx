@@ -2,19 +2,15 @@ import React from "react"
 
 const RUTAS = {
     privacidad: "/privacidad",
-    descargo: "/descargo",
 }
 
 const normalizar = (link) =>
     typeof link === "string"
-        ? { label: link, href: RUTAS[link.toLowerCase()] ?? "#" }
+        ? { label: link, href: RUTAS[link.toLowerCase()] }
         : link
 
 const FooterBottom = ({
-    links = [
-        { label: "Privacidad", href: "/privacidad" },
-        { label: "Descargo", href: "/descargo" },
-    ],
+    links = [{ label: "Privacidad", href: "/privacidad" }],
     showCopyright = true,
     className = ""
 }) => {
@@ -30,17 +26,20 @@ const FooterBottom = ({
             border-t border-gray-200
             ${className}
         `}>
-            {/* Links de Privacidad y Descargo - siempre en fila */}
-            {links.map(normalizar).map((link) => (
-                <a
-                    key={link.label}
-                    href={link.href}
-                    className="hover:text-gray-700 transition-colors duration-200 whitespace-nowrap"
-                    aria-label={`Ver ${link.label.toLowerCase()}`}
-                >
-                    {link.label}
-                </a>
-            ))}
+            {/* Link de Privacidad */}
+            {links
+                .map(normalizar)
+                .filter((link) => link.href)
+                .map((link) => (
+                    <a
+                        key={link.label}
+                        href={link.href}
+                        className="hover:text-gray-700 transition-colors duration-200 whitespace-nowrap"
+                        aria-label={`Ver ${link.label.toLowerCase()}`}
+                    >
+                        {link.label}
+                    </a>
+                ))}
 
             {/* Copyright - siempre en la misma fila */}
             {showCopyright && (
