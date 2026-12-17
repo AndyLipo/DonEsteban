@@ -1,7 +1,20 @@
 import React from "react"
 
+const RUTAS = {
+    privacidad: "/privacidad",
+    descargo: "/descargo",
+}
+
+const normalizar = (link) =>
+    typeof link === "string"
+        ? { label: link, href: RUTAS[link.toLowerCase()] ?? "#" }
+        : link
+
 const FooterBottom = ({
-    links = ["Privacidad", "Descargo"],
+    links = [
+        { label: "Privacidad", href: "/privacidad" },
+        { label: "Descargo", href: "/descargo" },
+    ],
     showCopyright = true,
     className = ""
 }) => {
@@ -18,15 +31,15 @@ const FooterBottom = ({
             ${className}
         `}>
             {/* Links de Privacidad y Descargo - siempre en fila */}
-            {links.map((link, index) => (
-                <button
-                    key={index}
-                    className="hover:text-gray-700 transition-colors duration-200 cursor-pointer whitespace-nowrap"
-                    aria-label={`Ver política de ${link.toLowerCase()}`}
-
+            {links.map(normalizar).map((link) => (
+                <a
+                    key={link.label}
+                    href={link.href}
+                    className="hover:text-gray-700 transition-colors duration-200 whitespace-nowrap"
+                    aria-label={`Ver ${link.label.toLowerCase()}`}
                 >
-                    {link}
-                </button>
+                    {link.label}
+                </a>
             ))}
 
             {/* Copyright - siempre en la misma fila */}

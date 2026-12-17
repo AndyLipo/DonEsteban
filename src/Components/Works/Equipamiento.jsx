@@ -34,7 +34,7 @@ const trucks = [
             'Nuestro camión Hidrovac combina tecnología de aspiración de alto vacío con un sistema de hidrojet de alta presión. Es ideal para trabajos que requieren precisión, seguridad y resultados inmediatos.',
         detail:
             'Este equipo permite extraer, limpiar y desobstruir instalaciones subterráneas y superficiales, reduciendo el riesgo de daños en cañerías, cámaras y estructuras.',
-        image: '/public/assets/hidrovac.webp',
+        image: '/assets/hidrovac.webp',
         imageAlt: 'Camión desobstructor Hidrovac de Don Esteban',
         applications: [
             'Aspiración de barro, grasas, lodos industriales y aguas servidas.',
@@ -62,7 +62,7 @@ const trucks = [
             'Nuestro camión combinado Minivac está equipado con un sistema de alto vacío y de hidrolavado de alta presión, permitiendo realizar desagote y desobstrucción al mismo tiempo, con máxima eficiencia y rapidez.',
         detail:
             'Es una solución para trabajos exigentes en industrias, comercios, gastronomía, consorcios y obras.',
-        image: '/public/assets/minivacP.webp',
+        image: '/assets/minivacP.webp',
         imageAlt: 'Camión desobstructor Minivac de Don Esteban',
         applications: [
             'Desagote de líquidos y lodos.',
@@ -89,7 +89,7 @@ const trucks = [
             'Nuestro camión desobstructor con sistema de hidrojet está diseñado para realizar limpiezas profundas y desobstrucciones de cañerías mediante chorros de agua a alta presión.',
         detail:
             'Es el equipo ideal para obstrucciones severas, incrustaciones y mantenimiento preventivo en redes cloacales y pluviales, sin necesidad de romper pisos ni estructuras.',
-        image: '/public/assets/hidrojet.webp',
+        image: '/assets/hidrojet.webp',
         imageAlt: 'Camión desobstructor Hidrojet de Don Esteban',
         applications: [
             'Desobstrucción de cañerías.',
@@ -305,35 +305,20 @@ export const Equipamiento = () => {
         <div className="min-h-screen overflow-x-hidden bg-white text-slate-800">
             <Helmet>
                 <title>Camiones Hidrovac, Minivac e Hidrojet | Don Esteban</title>
-
                 <meta
                     name="description"
                     content="Conocé los camiones desobstructores Hidrovac, Minivac e Hidrojet de Don Esteban. Equipamiento especializado para desagotes, limpieza y desobstrucción de cañerías."
                 />
-
                 <meta name="robots" content="index, follow" />
+                <link rel="canonical" href="https://donestebanatmosfericos.com.ar/desobstruccion" />
 
-                <meta
-                    property="og:title"
-                    content="Camiones y Equipamiento | Don Esteban"
-                />
-
-                <meta
-                    property="og:description"
-                    content="Equipamiento especializado para desagotes, limpieza y desobstrucción de cañerías."
-                />
-
+                <meta property="og:title" content="Camiones y Equipamiento | Don Esteban" />
+                <meta property="og:description" content="Equipamiento especializado para desagotes, limpieza y desobstrucción de cañerías." />
                 <meta property="og:type" content="website" />
-
-                <meta
-                    property="og:url"
-                    content="https://donestebanatmosfericos.com.ar/equipamiento/"
-                />
-
-                <link
-                    rel="canonical"
-                    href="https://donestebanatmosfericos.com.ar/equipamiento/"
-                />
+                <meta property="og:locale" content="es_AR" />
+                <meta property="og:url" content="https://donestebanatmosfericos.com.ar/desobstruccion" />
+                <meta property="og:image" content="https://donestebanatmosfericos.com.ar/assets/desob-mini.webp" />
+                <meta name="twitter:card" content="summary_large_image" />
             </Helmet>
 
             <Navbar />
@@ -349,7 +334,7 @@ export const Equipamiento = () => {
                         <div className="max-w-2xl">
                             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-400/10 px-4 py-2 text-sm font-medium text-sky-200">
                                 <Truck size={17} />
-                                Trabajamos en todo el PAIS
+                                Trabajamos en todo el PAÍS
                             </div>
 
                             <h1 className="text-4xl font-black leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -634,7 +619,7 @@ export const Equipamiento = () => {
 
                         <div className="relative overflow-hidden rounded-3xl bg-slate-100 shadow-xl">
                             <img
-                                src="/public/assets/desobrtuctor.webp"
+                                src="/assets/desobrtuctor.webp"
                                 alt="Trabajo de limpieza y desobstrucción de cañerías"
                                 width="1000"
                                 height="800"
@@ -658,7 +643,7 @@ export const Equipamiento = () => {
                                     </p>
 
                                     <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-                                        ¿Necesitás una desobtrucción?
+                                        ¿Necesitás una desobstrucción?
                                     </h2>
 
                                     <p className="mt-4 leading-7 text-slate-300">

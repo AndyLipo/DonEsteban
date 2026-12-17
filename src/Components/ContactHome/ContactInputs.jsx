@@ -131,6 +131,10 @@ const ContactInputs = ({
                             isSubmitting={state.submitting}
                         />
                     </div>
+                    <p className="text-xs leading-5 text-slate-500">
+                        Al enviar este formulario aceptás nuestra{' '}
+                        <a href="/privacidad" className="underline">Política de Privacidad</a>.
+                    </p>
                 </div>
             </form>
         </div>

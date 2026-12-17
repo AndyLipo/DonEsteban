@@ -106,38 +106,21 @@ export const Destapacion = () => {
     return (
         <div className="min-h-screen overflow-x-hidden bg-white text-slate-800">
             <Helmet>
-                <title>
-                    Destapaciones y Desagotes en Escobar | Don Esteban
-                </title>
-
+                <title>Destapaciones y Desagotes en Escobar | Don Esteban</title>
                 <meta
                     name="description"
                     content="Servicio de destapaciones y desagote de pozos ciegos en Escobar y Zona Norte. Consultá por limpieza de cámaras sépticas y obstrucciones en desagües."
                 />
-
                 <meta name="robots" content="index, follow" />
+                <link rel="canonical" href="https://donestebanatmosfericos.com.ar/destapacion" />
 
-                <meta
-                    property="og:title"
-                    content="Destapaciones y Desagotes en Escobar | Don Esteban"
-                />
-
-                <meta
-                    property="og:description"
-                    content="Consultá por desagote de pozos ciegos, cámaras sépticas y destapaciones en Escobar y alrededores."
-                />
-
+                <meta property="og:title" content="Destapaciones y Desagotes en Escobar | Don Esteban" />
+                <meta property="og:description" content="Consultá por desagote de pozos ciegos, cámaras sépticas y destapaciones en Escobar y alrededores." />
                 <meta property="og:type" content="website" />
-
-                <meta
-                    property="og:url"
-                    content="https://donestebanatmosfericos.com.ar/destapacion/"
-                />
-
-                <link
-                    rel="canonical"
-                    href="https://donestebanatmosfericos.com.ar/destapacion/"
-                />
+                <meta property="og:locale" content="es_AR" />
+                <meta property="og:url" content="https://donestebanatmosfericos.com.ar/destapacion" />
+                <meta property="og:image" content="https://donestebanatmosfericos.com.ar/assets/camion-costado.webp" />
+                <meta name="twitter:card" content="summary_large_image" />
             </Helmet>
 
             <Navbar />
