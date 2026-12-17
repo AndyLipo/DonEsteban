@@ -6,6 +6,7 @@ import ScrollToTop from "./Components/ScrollTotop/ScrollToTop";
 import "./App.css";
 import { Destapacion } from "./Components/Works/Destapacion";
 import { Equipamiento } from "./Components/Works/Equipamiento";
+import Privacidad from "./Components/Legal/Privacidad";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
         <Route path="/contacto" element={<Contact />} />
         <Route path="/destapacion" element={<Destapacion />} />
         <Route path="/desobstruccion" element={<Equipamiento />} />
+        <Route path="/privacidad" element={<Privacidad />} />
 
         {/* Redirects por si alguien llega a las URLs con mayúscula */}
         <Route path="/About" element={<Navigate to="/about" replace />} />

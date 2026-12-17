@@ -1,6 +1,5 @@
 import React from "react"
 import FooterHero from "./FooterHero"
-import FooterNavigation from "./FooterNavigation"
 import FooterContact from "./FooterContact"
 import SocialLinks from "./SocialLinks"
 import ScrollToTopButton from "./ScrollToTopButton"
