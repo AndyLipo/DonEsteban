@@ -16,7 +16,7 @@ export default function Footer({
     email = "donestebanatmosferico@gmail.com",
     socialMedia = {},
     showScrollButton = true,
-    footerLinks = ["Privacidad", "Descargo"],
+    footerLinks = ["Privacidad"],
     showCopyright = true
 }) {
     return (
